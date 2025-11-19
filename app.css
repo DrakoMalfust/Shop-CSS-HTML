@@ -1,0 +1,298 @@
+  * {
+      margin: 0;
+      padding: 0;
+
+      box-sizing: border-box;
+
+      text-decoration: none;
+      list-style: none;
+  }
+
+  @font-face {
+      src: url("/fonts/Formular-Black.woff");
+      font-family: "Formular";
+      font-style: normal;
+      font-weight: normal;
+  }
+
+  @font-face {
+      src: url("/fonts/Formular-Bold.woff");
+      font-family: "Formular";
+      font-style: normal;
+      font-weight: normal;
+  }
+
+  @font-face {
+      src: url("/fonts/Formular-Light.woff");
+      font-family: "Formular";
+      font-style: normal;
+      font-weight: normal;
+  }
+
+  @font-face {
+      src: url("/fonts/Formular.woff");
+      font-family: "Formular";
+      font-style: normal;
+      font-weight: normal;
+  }
+
+  :root {
+      --purple: #8B5CF6;
+      --white: #F9FAFB;
+      --black: #111827;
+      --gray: #E5E7EB;
+
+      --radius: 4px;
+  }
+
+  body {
+      font-family: Formular, sans-serif;
+
+  }
+
+  /* <<HEADER>> */
+
+  .header {
+      max-width: 1920px;
+      max-height: 100vh;
+      width: 100%;
+      margin: 0 auto;
+      background-color: var();
+      padding: 24px 192px;
+  }
+
+  /* <<TOP START>> */
+  .header_top {
+      display: grid;
+      grid-template-areas: "logo price";
+      align-items: center;
+      justify-content: space-between;
+  }
+
+  .header_info {
+      display: grid;
+      grid-template-areas: "price contact";
+      align-items: center;
+      justify-content: space-between;
+      column-gap: 24px;
+  }
+
+  .logo {
+      grid-area: logo;
+      display: flex;
+      align-items: center;
+  }
+
+  .price {
+      grid-area: price;
+  }
+
+  .contact {
+      grid-area: contact;
+      position: relative;
+  }
+
+  .contact::before {
+      position: absolute;
+      border: 0.5px solid var(--purple);
+      content: "";
+      height: 74px;
+      left: -15px;
+  }
+
+  /* <<TOP END>> */
+  .header_bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 40px;
+  }
+
+  .header_list {
+      display: flex;
+      gap: 24px;
+  }
+
+  .header_button {
+      width: 196px;
+      height: 44px;
+      color: var(--white);
+      background-color: var(--purple);
+      border: none;
+      gap: 4px;
+      padding: 10px 28px;
+  }
+
+  .header_list>li>a {
+      color: var(--black);
+      transition: all 0.3s;
+  }
+
+  .header_list>li>a:hover {
+      color: var(--purple);
+  }
+
+  /* << END HEADER>> */
+  /* <<<<<<START MAIN CONTAINER>>>>>> */
+
+  .main-container {
+      background-color: var(--gray);
+      max-width: 1920px;
+      height: 100vh;
+      margin: 0 auto;
+      width: 100%;
+  }
+
+  /* <<HERO>> */
+  .hero {
+      display: flex;
+      padding: 50px 200px;
+      gap: 24px;
+  }
+
+  .hero-info {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      flex: 0;
+      gap: 12px;
+  }
+
+  .hero-info>img {
+      border-radius: 16px;
+  }
+
+  .hero-info>h1 {
+      color: #111827;
+  }
+
+  .hero-input {
+      display: flex;
+      flex-direction: column;
+      padding: 24px 27px;
+      background-color: var(--white);
+      border-radius: 16px;
+      flex-wrap: wrap;
+  }
+  
+  .input_name{
+    width: 500px;
+    margin: 0 100px;
+  }
+  
+  input{
+    margin: 10px 40px;
+  }
+
+  .hero_input_info {
+      align-items: center;
+      text-align: center;
+      gap: 16px;
+  }
+
+  /* <<HERO>> */
+
+
+
+  /* <<<<<< END MAIN CONTAINER >>>>>>> */
+
+  /* Fonts */
+  .xl2-black {
+      font-family: Formular;
+      font-weight: 900;
+      font-style: Black;
+      font-size: 24px;
+      line-height: 32px;
+      letter-spacing: 0%;
+      vertical-align: bottom;
+
+  }
+
+  .xl3-black {
+      font-family: Formular;
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 30px;
+      line-height: 36px;
+      letter-spacing: 0%;
+      text-align: center;
+      vertical-align: middle;
+
+  }
+
+  .xl4-black {
+      font-family: Formular;
+      font-weight: 900;
+      font-style: Black;
+      font-size: 36px;
+      line-height: 40px;
+      letter-spacing: 0%;
+      vertical-align: bottom;
+
+  }
+
+  .base-regular {
+      font-family: Formular;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      text-align: center;
+      vertical-align: middle;
+
+  }
+
+  .base-bold {
+      font-family: Formular;
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      vertical-align: bottom;
+  }
+
+  .sm-regular {
+      font-family: Formular;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: 0%;
+      vertical-align: middle;
+
+  }
+
+  .xl2-light {
+      font-family: Formular;
+      font-weight: 300;
+      font-style: Light;
+      font-size: 24px;
+      line-height: 32px;
+      letter-spacing: 0%;
+      vertical-align: middle;
+  }
+
+  .xl-light {
+      font-family: Formular;
+      font-weight: 300;
+      font-style: Light;
+      font-size: 20px;
+      line-height: 28px;
+      letter-spacing: 0%;
+      vertical-align: bottom;
+  }
+
+  .xl-regular {
+      font-family: Formular;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 20px;
+      line-height: 28px;
+      letter-spacing: 0%;
+      vertical-align: middle;
+
+  }
+
+  /* end fonts */
